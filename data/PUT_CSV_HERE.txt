@@ -1,0 +1,9 @@
+Taruh file dataset di folder ini (cukup 1 file .csv):
+
+    global_supply_chain_risk_2026.csv
+    (nama file bebas, boleh juga "global_supply_chain_risk_2026 (1).csv")
+
+Aplikasi otomatis mendeteksi file .csv di folder ini.
+Kolom wajib: Origin_Port, Destination_Port, Transport_Mode, Product_Category,
+Distance_km, Weight_MT, Fuel_Price_Index, Geopolitical_Risk_Score,
+Weather_Condition, Carrier_Reliability_Score, Disruption_Occurred
